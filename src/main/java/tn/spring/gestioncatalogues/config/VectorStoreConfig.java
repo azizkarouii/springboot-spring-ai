@@ -9,7 +9,7 @@ import org.springframework.context.annotation.Configuration;
 @Configuration
 public class VectorStoreConfig {
     @Bean
-    public SimpleVectorStore vectorStoreConfig(EmbeddingModel model){
+    public VectorStore vectorStore(EmbeddingModel model){
         return SimpleVectorStore.builder(model).build();
     }
 }
